@@ -1,0 +1,6 @@
+{
+  "name": "SPECIAL — 365 Days of Little Moments",
+  "description": "An interactive romantic digital anniversary storybook for Loly celebrating one year of memories from December 20, 2025 to December 20, 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
